@@ -1,0 +1,23 @@
+﻿__pycache__/
+*.pyc
+.env
+*.log
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.safetensors
+*.zip
+cache/
+tmp/
+wandb/
+tensorboard/
+checkpoint/
+checkpoints/
+.idea/
+.vscode/
+*.tar.gz
+
+# Large datasets are distributed via GitHub Releases
+data/augmented_training_sets/*.jsonl
+data/overlap10_protocol_sanitized_v2/train_base_overlap10.jsonl

@@ -1,0 +1,40 @@
+{
+  "base_train": "data/overlap10_protocol/train_base_overlap10.jsonl",
+  "aug_jsonl": "data/aug/overlap4_gpt54_tail1500/tail_selected_overlap4_gpt54_tail1500_realnodes_fixlabel.jsonl",
+  "out_jsonl": "data/overlap10_protocol/train_aug_overlap10_gpt54_tail1500.jsonl",
+  "aug_name": "gpt54_tail1500",
+  "base_total": 30681,
+  "base_per_cwe": {
+    "CWE-122": 5740,
+    "CWE-134": 3904,
+    "CWE-190": 5517,
+    "CWE-191": 3327,
+    "CWE-369": 921,
+    "CWE-400": 769,
+    "CWE-401": 3076,
+    "CWE-415": 842,
+    "CWE-416": 371,
+    "CWE-78": 6214
+  },
+  "aug_total": 3079,
+  "aug_per_cwe": {
+    "CWE-369": 579,
+    "CWE-400": 731,
+    "CWE-415": 640,
+    "CWE-416": 1129
+  },
+  "final_total": 33760,
+  "final_per_cwe": {
+    "CWE-122": 5740,
+    "CWE-134": 3904,
+    "CWE-190": 5517,
+    "CWE-191": 3327,
+    "CWE-369": 1500,
+    "CWE-400": 1500,
+    "CWE-401": 3076,
+    "CWE-415": 1482,
+    "CWE-416": 1500,
+    "CWE-78": 6214
+  },
+  "drop": {}
+}

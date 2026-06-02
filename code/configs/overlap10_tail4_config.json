@@ -1,0 +1,9 @@
+{
+  "label_space_path": "<PROJECT_ROOT>/data/overlap10_protocol/label_space_overlap10.json",
+  "tail4_cwes": [
+    "CWE-369",
+    "CWE-415",
+    "CWE-400",
+    "CWE-416"
+  ]
+}
